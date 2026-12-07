@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What Should I Wear?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>What, WEAR, When? ♡</h1>
+        <p class="subtitle">Your personal outfit generator</p>
+
+        <label for="name">What is your name?</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label for="occasion">What is the occasion?</label>
+        <select id="occasion">
+            <option value="class">Going to Class</option>
+            <option value="goingout">Going Out</option>
+            <option value="casual">Casual Day</option>
+            <option value="formal">Formal Event</option>
+        </select>
+
+        <label for="weather">What is the weather?</label>
+        <select id="weather">
+            <option value="cold">Cold</option>
+            <option value="warm">Warm</option>
+            <option value="hot">Hot</option>
+        </select>
+
+        <label for="style">What is your style?</label>
+        <select id="style">
+            <option value="trendy">Trendy</option>
+            <option value="comfy">Comfy</option>
+            <option value="casual">Casual</option>
+        </select>
+
+        <button onclick="generateOutfit()">Generate My Outfit ✨</button>
+        <button class="reset" onclick="resetOutfit()">Reset</button>
+
+        <div id="result">
+            Your perfect outfit awaits!
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

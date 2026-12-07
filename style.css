@@ -1,0 +1,98 @@
+/* Style the entire website */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fce4ec;
+    margin: 0;
+    padding: 30px 15px;
+    color: #63384b;
+}
+
+/* Main white container */
+.container {
+    max-width: 500px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #e6b7c8;
+}
+
+/* Website title */
+h1 {
+    color: #b85c85;
+    text-align: center;
+    font-family: Georgia, serif;
+}
+
+/* Subtitle */
+.subtitle {
+    text-align: center;
+    color: #9e7184;
+    margin-bottom: 30px;
+}
+
+/* Labels above each selection */
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+/* Text entry and dropdown menus */
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e8b5ca;
+    border-radius: 8px;
+    background-color: #fff8fa;
+    font-size: 16px;
+    box-sizing: border-box;
+    color: #63384b;
+}
+
+/* Generate button */
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    background-color: #c66c93;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #a84f77;
+}
+
+/* Reset button */
+.reset {
+    background-color: #f3d5e2;
+    color: #8c4263;
+    margin-top: 10px;
+}
+
+.reset:hover {
+    background-color: #e9b8ce;
+}
+
+/* Outfit results */
+#result {
+    background-color: #fff0f5;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+#result h2 {
+    color: #b85c85;
+}
+
+#result p {
+    padding: 8px;
+    border-bottom: 1px solid #efd0de;
+}
